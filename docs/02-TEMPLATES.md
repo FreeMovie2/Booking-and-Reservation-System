@@ -38,7 +38,7 @@ Rules:
 Customer:
 - กรอกชื่อ / เบอร์
 - รับหมายเลขคิว 
-- ETA
+- Estimated Time of Arrival
 
 Rules:
 - 1 เบอร์ = 1 คิว ต่อช่วงเวลา

@@ -4,7 +4,7 @@
 ระบบจองและสำรองที่นั่ง/คิว/บริการ ที่รองรับหลายประเภทธุรกิจ
 ผ่านแนวคิด **Template-based Booking** โดยใช้ core เดียว
 
-## Key Principles
+## Key Principles (หลักการสำคัญ)
 - ธุรกิจเลือก Template
 - Template กำหนดวิธีจอง + กฎ
 - Core Booking Engine ทำงานเหมือนกันทุกแบบ
